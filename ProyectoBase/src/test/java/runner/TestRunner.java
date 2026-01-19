@@ -10,7 +10,7 @@ import org.junit.runner.RunWith;
 
         features = "src/test/resources/features",
         glue = {"steps", "hooks"},
-        tags = "@LoginExitoso or @LoginFallido",
+        tags = "@Prueba",
         plugin = {
                 "pretty",
                 "html:target/cucumber-reports.html",

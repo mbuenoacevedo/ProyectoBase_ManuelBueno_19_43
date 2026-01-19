@@ -26,7 +26,6 @@ public class Hooks {
     @AfterStep
     public void tomarEvidencia(Scenario scenario) {
         final byte[] screenshot = ((TakesScreenshot) driver).getScreenshotAs(OutputType.BYTES);
-        // El adaptador de Extent Reports tomará este "attach" y lo pondrá justo debajo del paso
         scenario.attach(screenshot, "image/png", "Evidencia");
     }
 
